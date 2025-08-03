@@ -1,0 +1,31 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stopwatch App</title>
+  <link rel="stylesheet" href="task02.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>⏱ Smart Stopwatch</h1>
+      <p>Track your time efficiently with our beautiful timer</p>
+    </header>
+
+    <div class="stopwatch">
+      <div class="time" id="display">00:00:00</div>
+      <div class="buttons">
+        <button class="start" onclick="startTimer()">Start</button>
+        <button class="pause" onclick="pauseTimer()">Pause</button>
+        <button class="reset" onclick="resetTimer()">Reset</button>
+      </div>
+    </div>
+
+    <footer>
+      &copy; 2025 Stopwatch Web App. All rights reserved.
+    </footer>
+  </div>
+  <script src="task02.js"></script>
+</body>
+</html>
